@@ -6,9 +6,9 @@ CAD and STL files
 Build instructions (see below)
 
 <div align="center">
-  <img height="450px" alt="Screenshot 2026-05-24 155518" src="https://github.com/user-attachments/assets/a4ac51f4-5e63-4b8f-9350-29a00eb57094" />
+  <img height="420px" alt="Screenshot 2026-05-24 155518" src="https://github.com/user-attachments/assets/a4ac51f4-5e63-4b8f-9350-29a00eb57094" />
   &nbsp;&nbsp;&nbsp;
-  <img height="450px" alt="Screenshot 2026-05-24 215613" src="https://github.com/user-attachments/assets/37e36ed2-608a-4ee2-81a6-71ebc8764cff" />
+  <img height="420px" alt="Screenshot 2026-05-24 215613" src="https://github.com/user-attachments/assets/37e36ed2-608a-4ee2-81a6-71ebc8764cff" />
 </div>
 
 
