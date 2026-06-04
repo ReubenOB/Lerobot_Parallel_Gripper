@@ -11,10 +11,14 @@ Build instructions (see below)
 -->
 
 <div align="center">
-  <table>
+  <table style="border-collapse: collapse; border: none;">
     <tr>
-      <td><img width="788" height="795" alt="597275671-a4ac51f4-5e63-4b8f-9350-29a00eb57094" src="https://github.com/user-attachments/assets/9e10feae-5fa0-44b6-8212-e47129bc82ca" /></td>
-      <td><img width="690" height="658" alt="597301678-37e36ed2-608a-4ee2-81a6-71ebc8764cff" src="https://github.com/user-attachments/assets/c4da5555-7f9b-423c-abad-3324cd790bb3" /></td>
+      <td style="border: none; padding: 0 10px;">
+        <img alt="597275671-a4ac51f4-5e63-4b8f-9350-29a00eb57094" src="https://github.com/user-attachments/assets/9e10feae-5fa0-44b6-8212-e47129bc82ca" style="height: 360px; width: auto; display: block;" />
+      </td>
+      <td style="border: none; padding: 0 10px;">
+        <img alt="597301678-37e36ed2-608a-4ee2-81a6-71ebc8764cff" src="https://github.com/user-attachments/assets/c4da5555-7f9b-423c-abad-3324cd790bb3" style="height: 360px; width: auto; display: block;" />
+      </td>
     </tr>
   </table>
 </div>
