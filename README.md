@@ -6,9 +6,7 @@ CAD and STL files
 Build instructions (see below)
 
 <div align="center">
-  <img height="420px" alt="Screenshot 2026-05-24 155518" src="https://github.com/user-attachments/assets/a4ac51f4-5e63-4b8f-9350-29a00eb57094" />
-  &nbsp;&nbsp;&nbsp;
-  <img height="420px" alt="Screenshot 2026-05-24 215613" src="https://github.com/user-attachments/assets/37e36ed2-608a-4ee2-81a6-71ebc8764cff" />
+  <img width="360" alt="Linkage-based parallel gripper with camera mount" src="media/gripper_render.png" />
 </div>
 
 
@@ -60,8 +58,10 @@ NOTE:
 5. On each finger_base on the bottom attach the link by using an M3x8 flat head bolt. Do not screw this tightly the link needs to be able to rotate freely.
 6. [Optional] - Apply some grease on the gripper rail and internal guide of the finger_base. 
 7. Slide the assembled finger_bases onto the gripper rail and screw the oother end of the link into its respective hole on the drive_arm with 2 M3x8 flat head bolts.
-   
-https://github.com/user-attachments/assets/474c8fa1-2106-462c-abc5-244546f88bd4
+
+<p align="center"><img src="media/gripper_top_half_assembly.gif" width="640" alt="Gripper top half assembly"></p>
+
+▶️ [Full-quality video (with audio)](assembly%20video/gripper_top_half_assembly.mp4)
 
 ### 2. Finger Assembly 
 | M2.5x6mm flat head bolts |
@@ -70,8 +70,10 @@ https://github.com/user-attachments/assets/474c8fa1-2106-462c-abc5-244546f88bd4
 1. Slide the TPU fingerpad onto the finger. 
 2. Stretch the side gap of the fingerpad to place the M2.5x6mm flat head bolt.
 3. Using the small hole on the front of the fingerpad insert an allen key to screw the bolt.
-   
-https://github.com/user-attachments/assets/52375548-0213-4d06-9e01-084109e3a1eb
+
+<p align="center"><img src="media/finger_assembly.gif" width="640" alt="Finger assembly"></p>
+
+▶️ [Full-quality video (with audio)](assembly%20video/finger_assembly.mp4)
 
 
 ### 3. Installing Fingers
@@ -81,7 +83,9 @@ https://github.com/user-attachments/assets/52375548-0213-4d06-9e01-084109e3a1eb
 
 Each assembled finger is attached with 2 M3x12mm bolts onto the finger_base.
 
-https://github.com/user-attachments/assets/88bc35f4-bdb3-4d58-8be9-e6ed19c60cb1
+<p align="center"><img src="media/Installing_Fingers.gif" width="640" alt="Installing fingers"></p>
+
+▶️ [Full-quality video (with audio)](assembly%20video/Installing_Fingers.mp4)
 
 
 ### 4. Gripper Bottom Half Assembly
@@ -92,7 +96,9 @@ https://github.com/user-attachments/assets/88bc35f4-bdb3-4d58-8be9-e6ed19c60cb1
 2. Using 5 M3x6mm pan head bolt screw the motor_frame to the wrist motor mount of the S101 arm.
 3. With 4 M3x12mm bolts screw the gripper top half assembly to the motor_frame.
 
-https://github.com/user-attachments/assets/be5841ad-a421-4c08-b0a4-fce5411fe9f8
+<p align="center"><img src="media/gripper_bottom_assembly.gif" width="640" alt="Gripper bottom half assembly"></p>
+
+▶️ [Full-quality video (with audio)](assembly%20video/gripper_bottom_assembly.mp4)
 
 ### 5. Camera Mount Assembly
 | M2.5x10mm bolts | M2.5 nuts  |
@@ -101,7 +107,9 @@ https://github.com/user-attachments/assets/be5841ad-a421-4c08-b0a4-fce5411fe9f8
 1. The U20CAM-1080p-1 camera is mounted to the camera_mount wiht 4 M2.5x10mm bolts and 4 M2.5 nuts.
 2. on the same bolts slide the camera_back_lid on to the excess thread and use 4 more M2.5 nuts to secure the lid in place. 
 
-https://github.com/user-attachments/assets/5b401d8d-8fec-43a5-8f7b-e2b842b9f942
+<p align="center"><img src="media/camera_mount_assembly.gif" width="640" alt="Camera mount assembly"></p>
+
+▶️ [Full-quality video (with audio)](assembly%20video/camera_mount_assembly.mp4)
 
 ### 6. Intalling Camera Mount
 | M3x8mm bolts |
@@ -110,7 +118,6 @@ https://github.com/user-attachments/assets/5b401d8d-8fec-43a5-8f7b-e2b842b9f942
 
 The camera mount assembly is attached with 2 M3x8mm bolt
 
-https://github.com/user-attachments/assets/6c010e97-d51d-42a8-8a83-e475865931f7
+<p align="center"><img src="media/camera_mount_install.gif" width="640" alt="Installing camera mount"></p>
 
-
-
+▶️ [Full-quality video (with audio)](assembly%20video/camera_mount_install.mp4)
