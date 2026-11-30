@@ -1,9 +1,14 @@
 # Lerobot Parallel Gripper
 This guide covers a linkage-based parallel gripper designed for the LeRobot SO-101 arms, intended as a fix for the broken or misaligned teeth commonly seen with printed rack-and-pinion parallel grippers.
 
+> **Part of Fixate (IEEE RA-L, 2026).** This gripper was designed for, and open-sourced as part of, the journal paper
+> *Fixate: Gaze-Only Imitation Learning with Attention-Aware Supervisory Control for Assistive Bimanual Robotic Manipulation*,
+> accepted to IEEE Robotics and Automation Letters. It is the gripper used on both arms of the bimanual SO-101 platform in that work.
+> Main project page and code: **[ReubenOB/Fixate-Gaze-Only-Imitation-Learning](https://github.com/ReubenOB/Fixate-Gaze-Only-Imitation-Learning)**
+
 The repository contains:
-CAD and STL files
-Build instructions (see below)
+- CAD (STEP) and STL files
+- Build instructions with assembly videos (see below)
 <!--
 <div align="center">
   <img width="360" alt="Linkage-based parallel gripper with camera mount" src="media/gripper_render.png" />
@@ -134,3 +139,20 @@ The camera mount assembly is attached with 2 M3x8mm bolt
 <p align="center"><img src="media/camera_mount_install.gif" width="640" alt="Installing camera mount"></p>
 
 ▶️ [Full-quality video (with audio)](assembly%20video/camera_mount_install.mp4)
+
+## Citation
+
+If you use this gripper, please cite the Fixate paper:
+
+```bibtex
+@article{obrien2026fixate,
+  title   = {Fixate: Gaze-Only Imitation Learning with Attention-Aware Supervisory
+             Control for Assistive Bimanual Robotic Manipulation},
+  author  = {O'Brien, Reuben and de Lange, Rudy De-Xin and Gao, Geng and
+             Liarokapis, Minas and Aragon-Camarasa, Gerardo and Gerez, Lucas},
+  journal = {IEEE Robotics and Automation Letters},
+  year    = {2026}
+}
+```
+
+ARARA Lab, James Watt School of Engineering, University of Glasgow.
