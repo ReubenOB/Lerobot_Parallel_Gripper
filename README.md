@@ -156,3 +156,7 @@ If you use this gripper, please cite the Fixate paper:
 ```
 
 ARARA Lab, James Watt School of Engineering, University of Glasgow.
+
+## License
+
+Released under the [Apache License 2.0](LICENSE), the same licence as the SO-ARM100 / SO-101 hardware.
