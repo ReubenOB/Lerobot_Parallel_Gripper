@@ -1,9 +1,9 @@
 # Lerobot Parallel Gripper
 This guide covers a linkage-based parallel gripper designed for the LeRobot SO-101 arms, intended as a fix for the broken or misaligned teeth commonly seen with printed rack-and-pinion parallel grippers.
 
-> **Part of Fixate (IEEE RA-L, 2026).** This gripper was designed for, and open-sourced as part of, the journal paper
+> **Part of Fixate (accepted for publication in IEEE RA-L, 2026).** This gripper was designed for, and open-sourced as part of, the journal paper
 > *Fixate: Gaze-Only Imitation Learning with Attention-Aware Supervisory Control for Assistive Bimanual Robotic Manipulation*,
-> accepted to IEEE Robotics and Automation Letters. It is the gripper used on both arms of the bimanual SO-101 platform in that work.
+> accepted for publication in IEEE Robotics and Automation Letters (November 2026). It is the gripper used on both arms of the bimanual SO-101 platform in that work.
 > Main project page and code: **[ReubenOB/Fixate-Gaze-Only-Imitation-Learning](https://github.com/ReubenOB/Fixate-Gaze-Only-Imitation-Learning)**
 
 The repository contains:
